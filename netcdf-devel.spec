@@ -28,10 +28,10 @@
 Summary:	Libraries to use the Unidata network Common Data Form (netCDF)
 Name:		%{name}
 Version:	3.6.3
-Release:	1
+Release:	2
 Group:		Development/C
 License:	distributable (see COPYRIGHT)
-Url:		https://www.unidata.ucar.edu/packages/netcdf/index.html
+Url:		https://www.unidata.ucar.edu/software/netcdf
 Source0:	ftp://ftp.unidata.ucar.edu/pub/netcdf/netcdf-%{version}.tar.gz
 Source1:	ftp://ftp.unidata.ucar.edu/pub/netcdf/guidec.pdf.bz2
 Source2:	ftp://ftp.unidata.ucar.edu/pub/netcdf/guidec.html.tar.bz2
